@@ -1,0 +1,26 @@
+meta {
+  name: User Registration
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8081/api/codefest/register/cashier
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "firstname":"Sandra",
+    "lastname":"Amponsah",
+    "username":"Sandy",
+    "password":"sandy",
+    "confirmPassword":"sandy"
+    
+  }
+}
+
+settings {
+  encodeUrl: true
+}

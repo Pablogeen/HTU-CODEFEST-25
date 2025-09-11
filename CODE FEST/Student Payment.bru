@@ -1,0 +1,25 @@
+meta {
+  name: Student Payment
+  type: http
+  seq: 9
+}
+
+post {
+  url: http://localhost:8081/api/v1/payment/0323080990
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJhdXRob3JpdGllcyI6WyJDQVNISUVSIl0sInN1YiI6IkFsbyIsImlhdCI6MTc1NzE4MjI0MSwiZXhwIjoxNzU3MTgyNTQxfQ.HAnE78kNoI0SpdResYG69lVYJE96l4QqEdHRI-mzEaM
+}
+
+body:json {
+  {
+    "amount":200
+  }
+}
+
+settings {
+  encodeUrl: true
+}

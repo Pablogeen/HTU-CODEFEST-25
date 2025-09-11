@@ -1,0 +1,33 @@
+meta {
+  name: Add Student
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:8081/api/v1/student/add
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJzdWIiOiJSb21lbyIsImlhdCI6MTc1NzE3NDQ2NCwiZXhwIjoxNzU3MTc0NzY0fQ.jbxB0IYOB2_icrcF7327qGoT5_9Bz3IYV1w9PRwOk-8
+}
+
+body:json {
+  {
+    "firstname":"Josias",
+    "lastname":"Kelewele",
+    "index":"043434545",
+    "programme":"Civil Engineering",
+    "phone":"0242356577",
+    "position":"Student",
+    "year":"400",
+    "email":"josias@gmail.com",
+    "password":"josias"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

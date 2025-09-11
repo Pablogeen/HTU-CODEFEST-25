@@ -1,0 +1,19 @@
+meta {
+  name: Delete Student
+  type: http
+  seq: 7
+}
+
+delete {
+  url: http://localhost:8081/api/v1/student/delete/7
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJzdWIiOiJSb21lbyIsImlhdCI6MTc1NzE3NDk3NCwiZXhwIjoxNzU3MTc1Mjc0fQ.yfwcVXGAIGKHmZ1Q0Bx0ILvDg7DVIc6qlXAW8ajGETA
+}
+
+settings {
+  encodeUrl: true
+}

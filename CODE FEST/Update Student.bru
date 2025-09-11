@@ -1,0 +1,33 @@
+meta {
+  name: Update Student
+  type: http
+  seq: 6
+}
+
+put {
+  url: http://localhost:8081/api/v1/student/update/9
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJzdWIiOiJSb21lbyIsImlhdCI6MTc1NzE3NjIwMiwiZXhwIjoxNzU3MTc2NTAyfQ.GHMGHv1CyONQFaOGq4KEBopdBMTVBQ_LjnGZty45VXQ
+}
+
+body:json {
+  {
+    "firstname":"Hazard",
+    "lastname":"Batsa",
+    "index":"03545545",
+    "programme":"Computer Science",
+    "phone":"445465477",
+    "position":"Student",
+    "year":"400",
+    "email":"hazard@gmail.com",
+    "password":"hazard"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
